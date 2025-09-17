@@ -1,0 +1,1689 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "gilroy";
+    
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+#main{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    background-image: url(https://images.ctfassets.net/x7j9qwvpvr5s/6a5EjSFiPPkEExe5jJhXgc/e19ba4c4f5bf87d92fcf572823131b52/Ducati-Multistrada-V4-Rally-MY23-overview-hero-1600x1000.jpg?fm=webp&q=90);
+    background-position: center;
+    background-size: cover;
+    
+}
+#overlay{
+    /* position: relative; */
+
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.37);
+}
+#navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 50px;
+    width: 100%;
+    height: 11%;
+    color: white;
+    /* background-color: antiquewhite; */
+    
+}
+.navl{
+    height: 100%;
+    /* width:30%; */
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+    /* justify-content: space-between; */
+    gap: 20px;
+}
+
+.navl img{
+    width: 20%;
+    color: white;
+}
+.navr{
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 20px;
+    align-items: center;
+    /* background-color: blue; */
+}
+.navr h4{
+    font-size: 18px;
+    font-weight: 400;
+}
+.navr1{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.navr2{
+    align-items: center;
+    display: flex;
+    gap: 10px;
+
+}
+#float{
+    margin-top: 8px;
+    position: fixed;
+    width: 95%;
+    height: 18%;
+    background-color: white;
+    /* margin-left: 20px; */
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    border-radius: 2px;
+    gap: 20px;
+    box-shadow: 0 6px 24px 0 rgba(0,0,0,0.2);;
+}
+.floatl{
+    padding-left: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* background-color: red; */
+    width: 55%;
+    
+}
+.floatl>i{
+    font-size: 19px;
+    font-weight: 600;
+}
+.floatl h4{
+    font-size: 15px;
+    font-weight: 500;
+}
+.floatl .model i{
+     color: rgba(106, 105, 105, 0.523);
+}
+.model{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.event{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.floatl .event i{
+    color: rgba(106, 105, 105, 0.523);
+}
+.image img{
+       width: 50%;
+       /* margin-top: 15px; */
+    
+}
+.floatr{
+    padding-left: 50px;
+    padding-right: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* background-color: rgb(36, 146, 206); */
+    width: 40%;
+    
+}
+.floatr h4{
+    font-weight: 500;
+    font-size: 15px;
+}
+#down{
+    width: 100%;
+    height: 68%;
+    margin-top: 9%;
+    /* background-color: antiquewhite; */
+    display: flex;
+}
+#down #downL{
+    width: 50%;
+    height: 100%;
+    /* background-color: aqua; */
+    line-height: 45px;
+    padding-left: 30px;
+
+}
+#downL h4{
+    padding-top: 10%;
+    font-size: 17px;
+    color: white;
+}
+
+#downL h1{
+    font-size: 52px;
+    color: white;
+    word-spacing: 4px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-top: 10px;
+}
+#downL h5{
+    font-size: 19px;
+    margin-top: 2%;
+    color: white;
+    font-weight: 450;
+    word-spacing: 2px;
+}
+.down2L{
+    display: flex;
+    gap: 10px;
+    width: 50%;
+    height: 20%;
+    /* background-color: beige; */
+}
+.down2L .dot{
+    margin-top: 30%;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: 1px solid white;
+    background-color:transparent;
+}
+.dot:nth-child(2){
+     background-color: white;
+}
+#down #downR{
+    width: 50%;
+    height: 100%;
+    /* background-color: rgb(8, 124, 124) */
+}
+#downR button{
+    padding: 20px 40px;
+    margin-top: 43%;
+    margin-left: 64%;
+    font-size: 15px;
+    color:white ;
+    font-weight: 700;
+    background-color: red;
+    border: none;
+    border-radius: 3px;
+    box-shadow: 2px 2px 15px rgb(47, 46, 46);
+} 
+#main2{
+    width: 100%;
+    height: 100%;
+    background-color: aliceblue;
+}
+#upper{
+    width: 100%;
+    height: 30%;
+    /* background-color: beige; */
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-left: 20%;
+}
+#upper h2{
+    color: gainsboro;
+    font-size: 32px;
+    font-weight: 500;
+    letter-spacing: 3px;
+}
+.line{
+    
+    width: 25%;
+    height: 1px;
+    
+    background-color:gainsboro;
+}
+#upper2{
+    width: 100%;
+    height: 85%;
+    background-color:white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    overflow: scroll;
+    /* overflow-x: auto; */
+    overflow-y: hidden;
+    /* white-space: nowrap; */
+    /* overflow: auto; */
+}    
+.bike{
+    width: auto;
+    height: 100%;
+    background-color: white;
+}
+.bike h5{
+    font-weight: 400;
+    font-size: 15px;
+    letter-spacing: 2px;
+}
+.bike h4{
+    font-weight: 500;
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+#upper2::-webkit-scrollbar {
+    height: 5px;           /* width of the entire scrollbar */
+    
+}
+  
+#upper2::-webkit-scrollbar-track {
+    background: rgba(128, 128, 128, 0.475);        /* color of the tracking area */
+    
+}
+  
+#upper2::-webkit-scrollbar-thumb {
+    background-color:red;    /* color of the scroll thumb */
+    border-radius: 10px;       /* roundness of the scroll thumb */
+    /* width: 2px; */
+    border: 3px solid red;  /* creates padding around scroll thumb */
+}
+#upper2::-webkit-scrollbar-thumb:hover {
+    width: 15px;
+    background-color: blue;
+    cursor: grab;
+}
+#main3{
+    width: 100%;
+    height: 100%;
+    /* background-color: aquamarine; */
+}
+#upper3{
+    margin-top: 15%;
+    width: 100%;
+    height: 30%;
+    /* background-color: beige; */
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-left: 20%;
+}
+#upper3 h2{
+    color: gainsboro;
+    font-size: 35px;
+    font-weight: 500;
+    letter-spacing: 3px;
+}
+.line{
+    
+    width: 25%;
+    height: 1px;
+    
+    background-color:gainsboro;
+}
+#down3{
+    width: 100%;
+    height: 67%;
+    /* background-color: rgb(28, 85, 85); */
+    display: flex;
+    padding: 20px;
+    
+}
+#down3:hover{
+    box-shadow: 0 0 17px 0 rgba(0,0,0,0.1);
+
+}
+#down3l{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    /* align-items: center; */
+    gap: 30px;
+}
+#down3l .redline{
+    height: 100%;
+    width: 4px;
+    background-color: red;
+}
+#down3l h5{
+    margin-top: 30px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    color: grey;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down3l h2{
+    margin: 12px 0;
+    font-size: 27px;
+    /* letter-spacing: 1px; */
+    line-height: 35px;
+    /* color: grey; */
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down3l p{
+    /* margin: 12px 0; */
+    font-size: 20px;
+    /* letter-spacing: 1px; */
+    line-height: 30px;
+    color:rgba(0, 0, 0, 0.874);
+    font-weight: 100;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down3l h4{
+    margin-top: 22px;
+    font-size: 16px;
+    /* letter-spacing: 1px; */
+    line-height: 35px;
+    color: red;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down3r{
+    width: 50%;
+    height: 100%;
+}
+#down3r img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+#main4{
+    width: 100%;
+    height: 100%;
+    background-color: white;
+}
+#down4{
+    width: 100%;
+    height: 67%;
+    /* background-color: rgb(28, 85, 85); */
+    display: flex;
+    padding: 20px;
+    margin-top: 3%;
+}
+#down4:hover{
+    box-shadow: 0 0 17px 0 rgba(0,0,0,0.1);
+
+}
+#down4l{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    /* align-items: center; */
+    gap: 30px;
+}
+#down4l .redline{
+    height: 100%;
+    width: 4px;
+    background-color: red;
+}
+#down4l h5{
+    margin-top: 30px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    color: grey;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down4l h2{
+    margin: 12px 0;
+    font-size: 27px;
+    /* letter-spacing: 1px; */
+    line-height: 35px;
+    /* color: grey; */
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down4l p{
+    /* margin: 12px 0; */
+    font-size: 20px;
+    /* letter-spacing: 1px; */
+    line-height: 30px;
+    color:rgba(0, 0, 0, 0.874);
+    color:;
+    font-weight: 100;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down4l h4{
+    margin-top: 22px;
+    font-size: 16px;
+    /* letter-spacing: 1px; */
+    line-height: 35px;
+    color: red;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down4r{
+    width: 50%;
+    height: 100%;
+}
+#down4r img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+#down5{
+    margin-top: 4%;
+    width: 100%;
+    height: 67%;
+    /* background-color: rgb(28, 85, 85); */
+    display: flex;
+    padding: 20px;
+    
+}
+#down5:hover{
+    box-shadow: 0 0 17px 0 rgba(0,0,0,0.1);
+
+}
+#down5l{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    /* align-items: center; */
+    gap: 30px;
+}
+#down5l .redline{
+    height: 100%;
+    width: 4px;
+    background-color: red;
+}
+#down5l h5{
+    margin-top: 30px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    color: grey;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down5l h2{
+    margin: 10px 0;
+    font-size: 24px;
+    /* letter-spacing: 1px; */
+    line-height: 31px;
+    /* color: grey; */
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down5l p{
+    /* margin: 12px 0; */
+    font-size: 18px;
+    /* letter-spacing: 1px; */
+    line-height: 30px;
+    color:rgba(0, 0, 0, 0.874);
+    letter-spacing: 1px;
+    font-weight: 100;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down5l h4{
+    margin-top: 12px;
+    font-size: 16px;
+    /* letter-spacing: 1px; */
+    line-height: 35px;
+    color: red;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down5r{
+    width: 50%;
+    height: 100%;
+}
+#down5r img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+#main6{
+    height: 100%;
+    width: 100%;
+    /* background-color: aqua; */
+}
+#down6{
+    margin-top: 23%;
+    width: 100%;
+    height: 48%;
+    /* background-color: rgb(28, 85, 85); */
+    display: flex;
+    padding: 20px;
+    
+}
+#down6:hover{
+    box-shadow: 0 0 17px 0 rgba(0,0,0,0.1);
+
+}
+#down6l{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    /* align-items: center; */
+    gap: 30px;
+}
+#down6l .redline{
+    height: 100%;
+    width: 4px;
+    background-color: red;
+}
+#down6l h5{
+    margin-top: 30px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    color: grey;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down6l h2{
+    margin: 13px 0;
+    font-size: 24px;
+    /* letter-spacing: 1px; */
+    line-height: 31px;
+    /* color: grey; */
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down6l p{
+    /* margin: 12px 0; */
+    font-size: 18px;
+    /* letter-spacing: 1px; */
+    line-height: 30px;
+    color:rgba(0, 0, 0, 0.874);
+    letter-spacing: 1px;
+    font-weight: 100;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down6l h4{
+    margin-top: 15px;
+    font-size: 16px;
+    /* letter-spacing: 1px; */
+    line-height: 35px;
+    color: red;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down6r{
+    width: 50%;
+    height: 100%;
+}
+#down6r img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+#down7{
+    margin-top: 3%;
+    width: 100%;
+    height: 48%;
+    /* background-color: rgb(28, 85, 85); */
+    display: flex;
+    padding: 20px;
+    
+}
+#down7:hover{
+    box-shadow: 0 0 17px 0 rgba(0,0,0,0.1);
+
+}
+#down7l{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    /* align-items: center; */
+    gap: 30px;
+}
+#down7l .redline{
+    height: 100%;
+    width: 4px;
+    background-color: red;
+}
+#down7l h5{
+    margin-top: 12px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    color: grey;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down7l h2{
+    margin: 10px 0;
+    font-size: 24px;
+    /* letter-spacing: 1px; */
+    line-height: 31px;
+    /* color: grey; */
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down7l p{
+    /* margin: 12px 0; */
+    font-size: 18px;
+    /* letter-spacing: 1px; */
+    line-height: 30px;
+    color:rgba(0, 0, 0, 0.874);
+    letter-spacing: 1px;
+    font-weight: 100;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down7l h4{
+    margin-top: 10px;
+    font-size: 16px;
+    /* letter-spacing: 1px; */
+    line-height: 35px;
+    color: red;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down7r{
+    width: 50%;
+    height: 100%;
+}
+#down7r img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+#main8{
+    width: 100%;
+    height: 50%;
+    /* background-color: blue; */
+    margin-top: 4%;
+    margin-bottom: 4%;
+}
+#down8{
+    margin-top: 3%;
+    width: 100%;
+    height: 48%;
+    /* background-color: rgb(28, 85, 85); */
+    display: flex;
+    padding: 20px;
+    
+}
+#main8:hover{
+    box-shadow: 0 0 17px 0 rgba(0,0,0,0.1);
+
+}
+#down8l{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    /* align-items: center; */
+    gap: 30px;
+}
+#down8l .redline{
+    height: 237%;
+    width: 4px;
+    background-color: red;
+}
+#down8l h5{
+    margin-top: 12px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    color: grey;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down8l h2{
+    margin: 10px 0;
+    font-size: 24px;
+    /* letter-spacing: 1px; */
+    line-height: 31px;
+    /* color: grey; */
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down8l p{
+    /* margin: 12px 0; */
+    font-size: 18px;
+    /* letter-spacing: 1px; */
+    line-height: 30px;
+    color:rgba(0, 0, 0, 0.874);
+    letter-spacing: 1px;
+    font-weight: 100;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down8l h4{
+    margin-top: 10px;
+    font-size: 16px;
+    /* letter-spacing: 1px; */
+    line-height: 35px;
+    color: red;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#down8r{
+    width: 50%;
+    height: 100%;
+}
+#down8r img{
+    width: 100%;
+    height: 237%;
+    object-fit: cover;
+    object-position: center;
+}
+#bigbox{
+    width: 100%;
+    height: 100%;
+    background-color: aquamarine;
+}
+#bigboxup{
+    width: 100%;
+    height: 85%;
+    background-color: antiquewhite;
+    display: flex;
+}
+.bbl{
+    width: 50%;
+    height: 100%;
+    background-color: aqua;
+    background-image: url(https://images.ctfassets.net/x7j9qwvpvr5s/7AnqlLSvI1VDRGdGus6Ix1/c1cc2e6d3028c9fe6b7b8d4acaba3632/DWP23-Looks-preview-802x561.jpg);
+    background-position: center;
+    background-size: cover;
+    overflow: hidden;
+    position: relative;
+}
+.overlay{
+    width: 100%;
+    height: 50%;
+    /* background-color: aqua; */
+    text-align: center;
+    /* margin-top: 46%; */
+    background: linear-gradient(transparent,black);
+    bottom: -50%;
+    position: absolute;
+    transition: all ease 0.5s;
+    text-align: center; 
+}
+.overlay h5{
+    /* margin-top: 15%; */
+    margin-bottom: 2%;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+.overlay h2{
+    color: white;
+    font-size: 25px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+}
+
+
+.overlay button{
+    margin: 5%;
+    color: white;
+    font-weight: 700;
+    background-color: transparent;
+    padding: 20px 30px;
+    border: 1px solid white;
+}
+.bbl:hover .overlay{
+    bottom: 0;
+}
+.bbr{
+    width: 50%;
+    height: 100%;
+    background-color: rgba(127, 255, 142, 0.733);
+    background-image: url(https://images.ctfassets.net/x7j9qwvpvr5s/73CTjn06AP8PD6PIYNPXkd/e8299cf4f0db925191767f0732942d3f/Ducati-Homepage-Racing-looks_-preview-802x561.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+.overlay2{
+    width: 100%;
+    height: 50%;
+    /* background-color: aqua; */
+    text-align: center;
+    /* margin-top: 46%; */
+    background: linear-gradient(transparent,black);
+    bottom: -50%;
+    position: absolute;
+    transition: all ease 0.5s;
+    text-align: center;  
+}
+.overlay2 h5{
+    /* margin-top: 15%; */
+    margin-bottom: 2%;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+.overlay2 h2{
+    color: white;
+    font-size: 25px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+}
+
+
+.overlay2 button{
+    margin: 5%;
+    color: white;
+    font-weight: 700;
+    background-color: transparent;
+    padding: 20px 35px;
+    border: 1px solid white;
+}
+.bbr:hover .overlay2{
+    bottom: 0;
+}
+#bigboxdown{
+    width: 100%;
+    height: 80%;
+    background-color: antiquewhite;
+    display: flex;
+}
+.bbdl{
+    width: 50%;
+    height: 100%;
+    background-color: aqua;
+    background-image: url(https://images.ctfassets.net/x7j9qwvpvr5s/5tv4r6dsbzaD5ETn7yOcw2/d9af1a019cb48bba0c90a90ccdef6704/Ducati-Homepage-Ducati-Heritage-looks_-preview-802x561.png);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+
+.overlay3{
+    width: 100%;
+    height: 50%;
+    /* background-color: aqua; */
+    text-align: center;
+    /* margin-top: 46%; */
+    background: linear-gradient(transparent,black);
+    bottom: -50%;
+    position: absolute;
+    transition: all ease 0.5s;
+    text-align: center;  
+}
+.overlay3 h5{
+    /* margin-top: 15%; */
+    margin-bottom: 2%;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+.overlay3 h2{
+    color: white;
+    font-size: 25px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+}
+
+
+.overlay3 button{
+    margin: 5%;
+    color: white;
+    font-weight: 700;
+    background-color: transparent;
+    padding: 18px 40px;
+    border: 1px solid white;
+}
+.bbdl:hover .overlay3{
+    bottom: 0;
+}
+.bbdr{
+    width: 50%;
+    height: 100%;
+    background-color: rgba(127, 255, 142, 0.733);
+    background-position: center;
+    background-size: cover;
+    background-image: url(https://images.ctfassets.net/rjyti9b6lmvy/5pUGNDtMPZPHMZX6ahCOLV/3c67a8a6135d3e31144ea593fc800338/V21L-Looks-preview-802x561.jpg);
+    position: relative;
+    overflow: hidden;
+}
+.overlay4{
+    width: 100%;
+    height: 50%;
+    /* background-color: aqua; */
+    text-align: center;
+    /* margin-top: 46%; */
+    background: linear-gradient(transparent,black);
+    bottom: -50%;
+    position: absolute;
+    transition: all ease 0.5s;
+    text-align: center;  
+}
+.overlay4 h5{
+    /* margin-top: 15%; */
+    margin-bottom: 2%;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+.overlay4 h2{
+    color: white;
+    font-size: 25px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+}
+
+
+.overlay4 button{
+    margin: 5%;
+    color: white;
+    font-weight: 700;
+    background-color: transparent;
+    padding: 18px 40px;
+    border: 1px solid white;
+}
+.bbdr:hover .overlay4{
+    bottom: 0;
+}
+#news{
+    width: 100%;
+    height: 100%;
+    background-color:white;
+    margin-top: 30%;
+}
+#nupper{
+    width: 100%;
+    height: 30%;
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-left: 20%;
+}
+#nupper h2{
+    color: gainsboro;
+    font-size: 32px;
+    font-weight: 500;
+    letter-spacing: 3px;
+}
+.line{
+    width: 25%;
+    height: 1px;
+    background-color:gainsboro;
+}
+#nlower{
+    width: 100%;
+    height: 68%;
+    /* background-color: aqua; */
+    display: flex;
+    gap: 10px;
+    padding: 8px 10px;
+}
+.newsbox{
+    margin-left: 2%;
+    width: 30%;
+    height: 100%;
+    /* background-color: beige; */
+    transition: all ease 0.3s;
+    box-shadow: 0 0 17px 0 rgba(79, 78, 78, 0.288);
+    
+
+}
+.newsbox:hover{
+    box-shadow: 0 0 17px 0 rgba(4, 4, 4, 0.441);
+
+}
+.nbup{
+    width: 100%;
+    height: 45%;
+    background-image: url(https://images.ctfassets.net/x7j9qwvpvr5s/4e5ji4VgUzzvZCyKm6MetI/0c305fb13ee8e444383265f0aea829e1/Superquadro-Mono-grid-imgtext-432x230.png);
+    background-position: center;
+    background-size: cover;
+}
+.nbdown{
+    width: 100%;
+    height:55% ;
+    /* background-color: azure; */
+    padding: 30px 40px;
+    
+
+}
+.nbdown h5{
+    color: gray;
+    font-size: 17px;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.nbdown p{
+    font-size: 19px;
+    letter-spacing: 0.8px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px 0;
+}
+.nbup1{
+    width: 100%;
+    height: 45%;
+    background-image: url(https://images.ctfassets.net/x7j9qwvpvr5s/6Q7DvSdLOeDqmZ6oN9OFP4/795b1b917c4f1bda7409bc8191fb42d3/Ducati-Offroad-grid-imgtext-432x230.png);
+    background-position: center;
+    background-size: cover;
+}
+.nbdown1{
+    width: 100%;
+    height:55% ;
+    /* background-color: azure; */
+    padding: 30px 40px;
+    
+
+}
+.nbdown1 h5{
+    color: gray;
+    font-size: 17px;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.nbdown1 p{
+    font-size: 19px;
+    letter-spacing: 0.8px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px 0;
+}
+.nbup2{
+    width: 100%;
+    height: 45%;
+    background-image: url(https://images.ctfassets.net/x7j9qwvpvr5s/1PPLEJJmKPKkuFIhYmQDED/cc29d885d646570a151f44b2f837ba48/GDC-2023-grid-imgtext-432x230.png);
+    background-position: center;
+    background-size: cover;
+}
+.nbdown2{
+    width: 100%;
+    height:55% ;
+    /* background-color: azure; */
+    padding: 30px 40px;
+    
+
+}
+.nbdown2 h5{
+    color: gray;
+    font-size: 17px;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.nbdown2 p{
+    font-size: 19px;
+    letter-spacing: 0.8px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px 0;
+}
+#main9{
+    width: 100%;
+    height: 100%;
+    /* background-color: antiquewhite; */
+    /* margin-top: 50%; */
+}
+#upper9{
+    width: 100%;
+    height: 30%;
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-left: 14%;
+}
+#upper9 h2{
+    color: gainsboro;
+    font-size: 32px;
+    font-weight: 500;
+    letter-spacing: 3px;
+}
+.line{
+    width: 20%;
+    height: 1px;
+    background-color:gainsboro;
+}
+#lower9{
+    width: 100%;
+    height: 50%;
+    background-color: red;
+    margin-top: 4%;
+    display: flex;
+}
+.lower9box1{
+    width: 31.5%;
+    height: 100%;
+    background-color: aqua;
+    background-image: url(https://images.ctfassets.net/x7j9qwvpvr5s/1ZXdvczbglxMJ5zvwXsY6C/105dc33f355c4fb32e052dacbec62421/Ducati-configurator-prefooter-shortcuts-640x360.png?fm=webp&q=90);
+    background-position: center;
+    background-size: cover;
+}
+#lboverlay{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.422);
+}
+#lboverlay h5{
+    color: white;
+    text-align: center;
+    padding-top: 35%;
+    font-size: 25px;
+    font-weight: 500;
+}
+#lboverlay:hover{
+    background-color: transparent;
+}
+.lower9box2{
+    width: 37%;
+    height: 100%;
+    /* background-color: aqua; */
+    background-image: url(https://images.ctfassets.net/x7j9qwvpvr5s/5Zgc9ugAzUicdj9OPXogj0/0fdb3ab27ae51def5e46fb8a292b1fb9/Scrambler-configurator-prefooter-shortcuts-640x360.png?fm=webp&q=90);
+    background-position: center;
+    background-size: cover;
+}
+#lboverlay2{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.422);
+}
+#lboverlay2 h5{
+    color: white;
+    text-align: center;
+    padding-top: 30%;
+    font-size: 25px;
+    font-weight: 500;
+}
+#lboverlay2:hover{
+    background-color: transparent;
+}
+.lower9box3{
+    width: 31.5%;
+    height: 100%;
+    background-color: aqua;
+    background-image: url(https://images.ctfassets.net/x7j9qwvpvr5s/2XzfIOtX86K90t7N4uXcb0/bfbbaccca6bae488debc269168262096/Shop-Ducati-prefooter-shortcuts-640x360.png?fm=webp&q=90);
+    background-position: center;
+    background-size: cover;
+}
+#lboverlay3{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.422);
+}
+#lboverlay3 h5{
+    color: white;
+    text-align: center;
+    padding-top: 35%;
+    font-size: 25px;
+    font-weight: 500;
+}
+#lboverlay3:hover{
+    background-color: transparent;
+}
+#main10{
+    width: 100%;
+    height: 100%;
+    /* background-color: antiquewhite; */
+    padding: 0 20px;
+}
+#main10up{
+    width: 100%;
+    height: 100%;
+    background-color: aqua;
+    background-image: url(https://images.ctfassets.net/x7j9qwvpvr5s/3pfSKDnjcQ91HLZeAibfMk/41ed0fb62f05bd2e91d707e2169fa4ce/XDiavel-Dark-banner-full-1330x600.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#main10up h2{
+    padding-top: 5%;
+    padding-left: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-weight: 500;
+    font-size: 28px;
+}
+#main10up p{
+    padding-left: 5%;
+    margin: 17px 0;
+    color: rgba(255, 255, 255, 0.667);
+    font-size: 19px;
+    font-weight: 100;
+    line-height: 28px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#main10up button{
+    margin-top: 12%;
+    margin-left: 5%;
+    padding: 25px 30px;
+    color: white;
+    background-color: red;
+    font-weight: 700;
+    font-size: 15px;
+    border: none;
+    border-radius: 2px;
+}
+#main10up button:hover{
+    cursor: pointer;
+}
+#main11{
+    width: 100%;
+    /* background-color: aqua; */
+    height: 60%;
+}
+#main11inner{
+    width: 90%;
+    height: 100%;
+    display: flex;
+    transition: all ease 0.3s;
+    box-shadow: 0 0 17px 0 rgba(79, 78, 78, 0.288);
+    margin-left: 5%;
+}
+#main11inner:hover{
+    box-shadow: 0 0 17px 0 rgba(7, 7, 7, 0.667);
+
+}
+.main11l{
+    width: 50%;
+    height: 100%;
+    /* background-color: antiquewhite; */
+    padding: 10px 30px;
+}
+
+.main11l h4{
+    margin-top: 12px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    color: grey;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main11l h3{
+    margin: 10px 0;
+    font-size: 24px;
+    /* letter-spacing: 1px; */
+    line-height: 31px;
+    /* color: grey; */
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main11l p{
+    /* margin: 12px 0; */
+    font-size: 18px;
+    /* letter-spacing: 1px; */
+    line-height: 30px;
+    color:rgba(0, 0, 0, 0.874);
+    letter-spacing: 1px;
+    font-weight: 100;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main11l h5{
+    margin-top: 10px;
+    font-size: 13px;
+    /* letter-spacing: 1px; */
+    line-height: 35px;
+    color: red;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main11r{
+    width: 50%;
+    height: 100%;
+    background-color: rgb(177, 109, 21);
+}
+.main11r img{
+    width: 100%;
+    height: 100%;
+}
+#main12{
+    width: 100%;
+    height: 100%;
+    padding: 0 55px;
+    margin-top: 4%;
+}
+#m12inner{
+    width: 100%;
+    height: 100%;
+    background-image: url(https://images.ctfassets.net/x7j9qwvpvr5s/4sgb2u8L2kJjXsFo6eNiNB/4709c9602fb748eec4ee6f4ce7b18972/Streetfighter-V2-configuratore-banner-full-1330x600.png);
+    background-position: center;
+    background-size: cover;
+}
+#m12inner h1{
+    color: white;
+    padding-top: 10%;
+    padding-left: 12%;
+    font-weight: 500;
+}
+#m12inner p{
+    color: white;
+    padding-left: 12%;
+    margin: 15px 0;
+    line-height: 28px;
+    font-size: 19px;
+}
+#m12inner button{
+    margin-left: 12%;
+    padding: 20px 40px;
+    margin-top: 10%;
+    
+    font-size: 15px;
+    color:white ;
+    font-weight: 700;
+    background-color: red;
+    border: none;
+    border-radius: 3px;
+}
+#main13{
+    width: 100%;
+    height: 60%;
+    padding: 0 55px;
+    margin-top: 6%;
+}
+#main13box{
+    width: 100%;
+    height: 100%;
+    /* background-color: aquamarine; */
+    display: flex;
+}
+.m13boxl{
+    width: 50%;
+    height: 100%;
+    /* background-color: beige; */
+    padding-top: 3%;
+    padding-left: 3%;
+}
+.m13boxl h4{
+    
+    font-size: 15px;
+    letter-spacing: 1px;
+    color: grey;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.m13boxl h3{
+    margin: 10px 0;
+    font-weight: 500;
+    word-spacing: 2px;
+    font-size: 24px;
+    /* letter-spacing: 1px; */
+}
+.m13boxl p{
+    font-size: 19px;
+    line-height: 27px;
+    color: rgba(0, 0, 0, 0.826);
+}
+.m13boxl h5{
+    font-size: 15px;
+    font-weight: 530;
+    font-family: Arial, Helvetica, sans-serif;
+    color: red;
+    margin: 5% 0;
+}
+.m13boxr{
+    width: 50%;
+    height: 100%;
+    background-image: url(https://images.ctfassets.net/x7j9qwvpvr5s/BhbkToG8sFAFWsn6kp9K3/be3cbec0fcf9f6a49eb342fb16a36745/Ducati-Approved-02-banner-Wide-663x249.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#main14{
+    width: 100%;
+    height: 90%;
+    /* background-color: aqua; */
+    margin-top: 4%;
+}
+#inmain14{
+    width: 91%;
+    margin-left: 5%;
+    height: 100%;
+    /* background-color: black; */
+    background-image: url(https://images.ctfassets.net/x7j9qwvpvr5s/6mrKcIDYdeCKOfLzYpSUPz/052532421f282d0cbf9cdc3fd9587b32/WDW-2022-04-banner-full-1330x600.jpg);
+    background-position: center;
+    background-size: cover;
+    padding: 5% 7%;
+}
+#inmain14 h4{
+    color: white;
+    font-size: 26px;
+    font-weight: 500;
+    line-height: 35px;
+    letter-spacing: 1.8px;
+}
+#inmain14 p{
+    margin: 2% 0;
+    color: rgba(255, 255, 255, 0.788);
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 30px;
+}
+#inmain14 button{
+    /* margin-left: 12%; */
+    padding: 20px 60px;
+    margin-top: 10%;
+    
+    font-size: 13px;
+    color:white ;
+    font-weight: 700;
+    background-color: red;
+    border: none;
+    border-radius: 2px;
+    letter-spacing: 1.3px;
+}
+#inmain14 button:hover{
+    cursor: pointer;
+}
+#main15{
+    width: 100%;
+    height: 100%;
+    /* background-color: aqua; */
+    margin-top: 4%;
+}
+#inmain15{
+    width: 91%;
+    margin-left: 5%;
+    height: 100%;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.21);
+
+    /* background-color: bisque; */
+}
+.inner15{
+    width: 100%;
+    height: 50%;
+    /* background-color: aqua; */
+    display: flex;
+    transition: all ease 0.3s;
+    box-shadow: 0 0 17px 0 rgba(79, 78, 78, 0.288);
+    
+}
+.inner15:hover{
+    box-shadow: 0 0 17px 0 rgba(7, 7, 7, 0.667);
+}
+.inner15l{
+    width: 50%;
+    height: 100%;
+    /* background-color: antiquewhite; */
+    padding-top: 3%;
+    padding-left: 3%;
+}
+
+.inner15l h4{
+    
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: grey;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.inner15l h3{
+    margin: 14px 0;
+    font-weight: 500;
+    word-spacing: 2px;
+    font-size: 24px;
+    /* letter-spacing: 1px; */
+}
+.inner15l p{
+    font-size: 19px;
+    line-height: 28px;
+    color: rgba(0, 0, 0, 0.826);
+}
+.inner15l h5{
+    font-size: 14px;
+    font-weight: 530;
+    font-family: Arial, Helvetica, sans-serif;
+    color: red;
+    margin: 7% 0;
+}
+.inner15r{
+    width: 50%;
+    height: 100%;
+    /* background-color: aliceblue; */
+    background-image: url(https://images.ctfassets.net/x7j9qwvpvr5s/55nit2u25LhV1KEzsGKzqy/937ce9221028ba686722ef508c2fb1e6/Accessori-Scarichi-01-Banner-Wide-663x249.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#inmain15 h6{
+    margin-top: 7%;
+    margin-left: 23%;
+    /* text-align: center; */
+    font-size: 15px;
+    line-height: 25px;
+    font-weight: 500;
+    /* color: rgba(0, 0, 0, 0.731); */
+}
+#main16{
+    width: 100%;
+    height: 80%;
+    margin-top: 4%;
+    text-align: center;
+    /* background-color: aquamarine; */
+    padding: 7%;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.21);
+
+}
+#main16 h4{
+    font-size: 25px;
+    font-weight: 500;
+}
+#main16 p{
+    margin: 2%;
+    line-height: 20px;
+    letter-spacing: 0.8px;
+    font-size: 13px;
+}
+#main16 h5{
+    margin-top: 2%;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 0.571);
+    font-size: 15px;
+}
+.input{
+    align-items: center;
+    gap: 10px;
+    margin-left: 18%;
+    display: flex;
+    margin-top: 3%;
+}
+.input input{
+    
+    padding: 15px 150px;
+}
+.input button{
+
+    padding: 18px 40px;
+    /* margin-top: 10%; */
+    
+    font-size: 13px;
+    color:white ;
+    font-weight: 700;
+    background-color: red;
+    border: none;
+    border-radius: 2px;
+    letter-spacing: 1.3px;
+}
+.input button:hover{
+    cursor: pointer;
+}
+#main17{
+    width: 100%;
+    height: 90%;
+    background-color: black;
+}
+.images{
+    padding-top: 5%;
+    /* margin-top: 5%; */
+    width: 100%;
+    height: 25%;
+    /* background-color: red; */
+}
+.images img{
+    width: 50%;
+    margin-left: 25%;
+}
+.main17sec{
+    width: 45%;
+    height: 10%;
+    justify-content: space-between;
+    display: flex;
+    font-size: 18px;
+    font-weight: 300;
+    color: rgba(128, 128, 128, 0.642);
+    /* gap: 10px; */
+    margin-left: 28%;
+    margin-top: 2%;
+    /* background-color: blue; */
+}
+.para{
+    width: 100%;
+    height: 20%;
+    /* background-color: aqua; */
+    color: rgba(128, 128, 128, 0.642);
+    text-align: center;
+    padding-top: 2%;
+}
+.footer{
+    width: 100%;
+    height: 30%;
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+.img1{
+    width: 10%;
+    height: 50%;
+    /* background-color: red; */
+}
+.img1 h5{
+    padding-left: 5px;
+    color: rgba(128, 128, 128, 0.642);
+    font-size: 13px;
+    font-weight: 800;
+}
+.img2{
+    /* margin-right: 13%; */
+    width: 25%;
+    height: 60%;
+    /* background-color: red; */
+    text-align: center;
+}
+.img2 img{
+    width: 16%;
+    
+}
+.img2 h5{
+    
+    color: rgba(128, 128, 128, 0.642);
+    font-size: 15px;
+}
+.logos{
+    width: 30%;
+    height: 50%;
+    /* background-color: aqua; */
+    display: flex;
+    align-items: center;
+    /* justify-content: space-between; */
+    gap:20px;
+}
+.logos i{
+    color: rgba(128, 128, 128, 0.642);
+    
+    font-size: 25px;
+}
+.img3{
+    width: 10%;
+    height: 50%;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: rgba(128, 128, 128, 0.642);
+    
+}
+@media (max-width:700px) {
+    #navbar{
+        display: none;
+    }
+}
